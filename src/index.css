@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-page: #ffffff;
+    --bg-card: #f8fafc;
+    --border-subtle: #e2e8f0;
+    --text-main: #020617;
+    --text-muted: #64748b;
+  }
+  
+  .dark {
+    --bg-page: #020617;
+    --bg-card: #0f172a;
+    --border-subtle: #1e293b;
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+  }
+
+  body {
+    background-color: var(--bg-page);
+    color: var(--text-main);
+  }
+}
+
+@theme {
+  --color-page: var(--bg-page);
+  --color-card: var(--bg-card);
+  --color-border-subtle: var(--border-subtle);
+  --color-text-main: var(--text-main);
+  --color-text-muted: var(--text-muted);
+
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: "Bricolage Grotesque", "Space Grotesk", sans-serif;
+  --font-mono: "Fira Code", "JetBrains Mono", monospace;
+  --color-brand-primary: #4f46e5;
+  --color-brand-success: #10b981;
+}
+
+/* Custom scroll bar style tweaks */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+

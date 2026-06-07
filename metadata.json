@@ -1,0 +1,6 @@
+{
+  "name": "Toolzhub",
+  "description": "High-performance digital tools, account management, and proxy asset marketplace with streamlined Telegram alerts and secure client onboarding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
